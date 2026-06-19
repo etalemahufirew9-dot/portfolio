@@ -14,12 +14,19 @@ font-size: 1.7rem;
     font-size: 1.5rem;
 }
 /* contact */
+.form{
+    padding: 24px;
+}
+.form-row{
+    flex-direction: column;
+    gap: 22px;
+}
 .input{
-    width: 80%;
+    width: 100%;
 }
 #msg{
-    width: 70%;
+    width: 100%;
     }
  #send{
-    width: 20%;
+    width: 100%;
 }
